@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Beauty | Digital Signage</title>
+    <!-- Cache Control -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <link rel="stylesheet" href="styles.css?v=m8n2b4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <div class="ambient-glow"></div>
+        <!-- Main Hero Section -->
+        <section class="hero-section">
+            <div class="hero-image-container">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1920&auto=format&fit=crop" alt="Beauty Model" class="hero-image">
+                <div class="overlay"></div>
+            </div>
+            <div class="brand-header">
+                <h1 class="logo">LUMINA</h1>
+                <p class="tagline">The Future of Radiance</p>
+            </div>
+            <div class="status-bar">
+                <span class="live-indicator"><span class="dot"></span> LIVE SCAN</span>
+                <span id="current-time">12:00 PM</span>
+            </div>
+            <div class="look-label">
+                <span class="label-accent">FEATURED LOOK</span>
+                <h2 class="look-title">Midnight Aurora</h2>
+            </div>
+        </section>
+
+        <!-- Bento Grid Sidebar/Overlay -->
+        <div class="bento-grid">
+            <!-- AI Skin Scan -->
+            <div class="bento-item scan-module">
+                <div class="scan-visual">
+                    <div class="scan-line"></div>
+                    <img src="https://images.unsplash.com/photo-1599733594230-6b823276abcc?q=80&w=400&auto=format&fit=crop" alt="Skin Texture">
+                </div>
+                <div class="bento-content">
+                    <h3>AI SKIN ANALYSIS</h3>
+                    <p class="stat">98% Hydration Match</p>
+                </div>
+            </div>
+
+            <!-- Featured Product -->
+            <div class="bento-item product-module active" id="product-display">
+                <div class="product-info">
+                    <span class="category">Lipstick</span>
+                    <h3 class="product-name">Velvet Aurora</h3>
+                    <p class="description">Metallic teal with silk-matte finish.</p>
+                    <div class="price">$32.00</div>
+                </div>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?q=80&w=400&auto=format&fit=crop" alt="Lipstick">
+                </div>
+            </div>
+
+            <!-- Beauty Tip -->
+            <div class="bento-item tip-module">
+                <div class="icon">✨</div>
+                <div class="bento-content">
+                    <h3>PRO TIP</h3>
+                    <p id="dynamic-tip">Apply metallic shades with a damp brush for maximum brilliance.</p>
+                </div>
+            </div>
+
+            <!-- QR Connect -->
+            <div class="bento-item qr-module">
+                <div class="qr-placeholder">
+                    <!-- Simple CSS QR Placeholder -->
+                    <div class="qr-code-box">
+                        <div class="qr-inner"></div>
+                    </div>
+                </div>
+                <div class="bento-content">
+                    <p>Scan to Try-On</p>
+                    <small>lumina.beauty/try</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Bar for Signage -->
+        <div class="system-progress">
+            <div class="progress-fill"></div>
+        </div>
+    </div>
+
+    <script src="script.js?v=m8n2b4"></script>
+</body>
+</html>
